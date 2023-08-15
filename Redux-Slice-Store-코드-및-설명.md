@@ -1,17 +1,17 @@
 ## 1 ) Slice 목록
-- likeSlice : 찜 목록과 관련된 상태 및 비동기 함수를 관리합니다.
+- likeSlice : 찜 목록과 관련된 상태 및 비동기 API 함수를 관리합니다.
 
-- moiveDataSlice : 영화 데이터와 관련된 상태 및 비동기 함수를 관리합니다.
+- moiveDataSlice : 영화 데이터와 관련된 상태 및 비동기 API 함수를 관리합니다.
 
-- mypageSlice : 마이페이지에서 사용되는 상태와 비동기 함수를 관리합니다.
+- mypageSlice : 마이페이지에서 사용되는 상태와 비동기 API 함수를 관리합니다.
 
-- reviewSlice : 리뷰와 관련된 상태와 비동기 함수를 관리합니다.
+- reviewSlice : 리뷰와 관련된 상태와 비동기 API 함수를 관리합니다.
 
-- searchSlice : 검색과 관련된 상태와 비동기 함수를 관리합니다.
+- searchSlice : 검색과 관련된 상태와 비동기 API 함수를 관리합니다.
 
-- signupSlice : 회원가입과 관련된 상태와 비동기 함수를 관리합니다.
+- signupSlice : 회원가입과 관련된 상태와 API 비동기 함수를 관리합니다.
 
-- userSlice : 유저와 관련된 상태와 비동기 함수를 관리합니다.
+- userSlice : 유저와 관련된 상태와 비동기 API 함수를 관리합니다.
 
 <br>
 
